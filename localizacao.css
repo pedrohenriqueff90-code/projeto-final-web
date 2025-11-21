@@ -1,0 +1,351 @@
+/* ========================================
+   LOCALIZAÇÃO - FATEC FRANCA
+   ======================================== */
+
+#abaLocalizacao {
+    padding: 0;
+    background: #f5f7fa;
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+
+.loc-header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.loc-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 30% 50%, rgba(255, 107, 53, 0.1) 0%, transparent 50%);
+}
+
+.loc-header-content {
+    position: relative;
+    z-index: 1;
+}
+
+.loc-header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.loc-header p {
+    color: rgba(255,255,255,0.8);
+    font-size: 1.2rem;
+}
+
+/* ========================================
+   CONTEÚDO PRINCIPAL (MAPA + INFO)
+   ======================================== */
+
+.loc-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+}
+
+/* MAPA */
+.loc-map {
+    background: #ddd;
+    min-height: 500px;
+}
+
+.loc-map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+}
+
+/* INFORMAÇÕES */
+.loc-info {
+    padding: 50px 40px;
+    background: #fff;
+}
+
+/* Card Principal */
+.loc-card-main {
+    text-align: center;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.loc-logo {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.loc-card-main h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2rem;
+    color: #1a1a2e;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.loc-subtitle {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Itens de Informação */
+.loc-details {
+    margin-bottom: 30px;
+}
+
+.loc-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.loc-item:last-child {
+    border-bottom: none;
+}
+
+.loc-icon {
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.loc-text strong {
+    display: block;
+    color: #1a1a2e;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.loc-text p {
+    color: #555;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Horários */
+.loc-schedule {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.loc-schedule h3 {
+    color: #1a1a2e;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.loc-schedule-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.loc-schedule-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background: #fff;
+    border-radius: 10px;
+    border-left: 4px solid #ff6b35;
+}
+
+.loc-schedule-item.loc-closed {
+    border-left-color: #dc3545;
+    opacity: 0.7;
+}
+
+.loc-day {
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.loc-time {
+    color: #666;
+    font-weight: 500;
+}
+
+/* Botão */
+.loc-btn {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.loc-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(255, 107, 53, 0.4);
+}
+
+/* ========================================
+   SEÇÃO SOBRE A FATEC
+   ======================================== */
+
+.loc-about {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    padding: 80px 20px;
+}
+
+.loc-about-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.loc-about h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.loc-about > .loc-about-content > p {
+    color: rgba(255,255,255,0.8);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.loc-courses h4 {
+    color: #ff6b35;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.loc-courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.loc-course {
+    background: rgba(255,255,255,0.05);
+    padding: 25px 20px;
+    border-radius: 15px;
+    color: #fff;
+    font-weight: 500;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+}
+
+.loc-course:hover {
+    background: rgba(255, 107, 53, 0.2);
+    border-color: rgba(255, 107, 53, 0.5);
+    transform: translateY(-5px);
+}
+
+/* ========================================
+   RESPONSIVIDADE
+   ======================================== */
+
+@media (max-width: 968px) {
+    .loc-content {
+        grid-template-columns: 1fr;
+    }
+
+    .loc-map {
+        min-height: 400px;
+    }
+
+    .loc-map iframe {
+        min-height: 400px;
+    }
+
+    .loc-info {
+        padding: 40px 25px;
+    }
+
+    .loc-header h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .loc-header {
+        padding: 60px 20px;
+    }
+
+    .loc-header h1 {
+        font-size: 1.8rem;
+        letter-spacing: 2px;
+    }
+
+    .loc-header p {
+        font-size: 1rem;
+    }
+
+    .loc-map {
+        min-height: 300px;
+    }
+
+    .loc-map iframe {
+        min-height: 300px;
+    }
+
+    .loc-info {
+        padding: 30px 20px;
+    }
+
+    .loc-card-main h2 {
+        font-size: 1.6rem;
+    }
+
+    .loc-logo {
+        font-size: 3rem;
+    }
+
+    .loc-about {
+        padding: 60px 20px;
+    }
+
+    .loc-about h3 {
+        font-size: 1.6rem;
+    }
+
+    .loc-courses-grid {
+        grid-template-columns: 1fr;
+    }
+}

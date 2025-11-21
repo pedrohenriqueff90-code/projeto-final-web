@@ -1,0 +1,70 @@
+/* Caixa de busca alinhada */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    justify-content: flex-start;
+}
+
+.search-box input {
+    width: 260px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.btn-search, 
+.btn-clear {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-search {
+    background: #0275d8; 
+    color: #fff;
+}
+.btn-search:hover {
+    background: #025aa5;
+}
+
+.btn-clear {
+    background: #d9534f; 
+    color: #fff;
+}
+.btn-clear:hover {
+    background: #c9302c;
+}
+
+/* Wrapper para não estourar o layout */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+#dynamicTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+#dynamicTable th,
+#dynamicTable td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+#dynamicTable th {
+    background: #f3f3f3;
+    cursor: pointer;
+    font-weight: bold;
+}
+#dynamicTable th:hover {
+    background: #e1e1e1;
+}

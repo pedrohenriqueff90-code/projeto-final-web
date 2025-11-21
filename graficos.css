@@ -1,0 +1,161 @@
+/* ========================================
+   GRÁFICOS - ESTILOS COMPLETOS
+   ======================================== */
+
+#abaGraficos {
+    padding: 0;
+    background: #f8f9fa;
+}
+
+#abaGraficos .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+#abaGraficos .form-section {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+/* ========================================
+   CARD DE CADA GRÁFICO
+   ======================================== */
+
+.grafico-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grafico-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ========================================
+   TÍTULO E DESCRIÇÃO
+   ======================================== */
+
+.grafico-titulo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Emojis diferentes para cada gráfico */
+.grafico-titulo::before {
+    content: '📊';
+    font-size: 1.3rem;
+}
+
+.grafico-card:nth-child(2) .grafico-titulo::before { content: '📈'; }
+.grafico-card:nth-child(3) .grafico-titulo::before { content: '🥧'; }
+.grafico-card:nth-child(4) .grafico-titulo::before { content: '📉'; }
+.grafico-card:nth-child(5) .grafico-titulo::before { content: '🍩'; }
+.grafico-card:nth-child(6) .grafico-titulo::before { content: '🎯'; }
+
+.grafico-descricao {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ========================================
+   CONTAINER DO GRÁFICO
+   ======================================== */
+
+.grafico-container {
+    position: relative;
+    width: 100%;
+    max-height: 450px;
+}
+
+.grafico-container canvas {
+    max-height: 400px;
+}
+
+/* Container menor para gráficos circulares (Pizza, Rosca, Radar) */
+.grafico-menor {
+    max-width: 600px;
+    margin: 0 auto;
+    max-height: 400px;
+}
+
+.grafico-menor canvas {
+    max-height: 350px;
+}
+
+/* ========================================
+   RESPONSIVIDADE - TABLET
+   ======================================== */
+
+@media (max-width: 768px) {
+    .grafico-card {
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+
+    .grafico-titulo {
+        font-size: 1.25rem;
+    }
+
+    .grafico-descricao {
+        font-size: 0.9rem;
+    }
+
+    .grafico-container {
+        max-height: 350px;
+    }
+
+    .grafico-container canvas {
+        max-height: 300px;
+    }
+
+    .grafico-menor {
+        max-height: 320px;
+    }
+
+    .grafico-menor canvas {
+        max-height: 280px;
+    }
+}
+
+/* ========================================
+   RESPONSIVIDADE - CELULAR
+   ======================================== */
+
+@media (max-width: 480px) {
+    #abaGraficos .container {
+        padding: 20px 15px;
+    }
+
+    .grafico-card {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .grafico-titulo {
+        font-size: 1.1rem;
+    }
+
+    .grafico-titulo::before {
+        font-size: 1.1rem;
+    }
+
+    .grafico-descricao {
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+        padding-bottom: 12px;
+    }
+}

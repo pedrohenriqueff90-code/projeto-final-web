@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Final - Menu Superior</title>
+    
+    <link rel="icon" type="image/jpeg" href="Imagens/trabalho_neto4.jpg">
+    
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="cadastro_pessoal.css">
+    <link rel="stylesheet" href="cadastro_estudantil.css">
+    <link rel="stylesheet" href="tabela.css">
+    <link rel="stylesheet" href="capa.css">
+    <link rel="stylesheet" href="carrosel.css">
+    <link rel="stylesheet" href="graficos.css">
+    <link rel="stylesheet" href="landpage.css">
+    <link rel="stylesheet" href="localizacao.css">
+</head>
+<body>
+
+    <nav class="top-navbar">
+        <div class="logo">PROJETO FINAL - ABAS</div>
+        <ul class="tab-menu">
+            <li class="tab-item active" data-tab="abaAbertura">Abertura</li>
+            <li class="tab-item" data-tab="abaCadastroPessoal">Cadastro Pessoal</li>
+            <li class="tab-item" data-tab="abaCadastroEstudantil">Cadastro Estudantil</li>
+            <li class="tab-item" data-tab="abaCadastroPostal">Cadastro Postal</li>
+            <li class="tab-item" data-tab="abaTabelaDinamica">Tabela Dinâmica</li>
+            <li class="tab-item" data-tab="abaCarrossel">Carrossel</li>
+            <li class="tab-item" data-tab="abaGraficos">Gráficos</li>
+            <li class="tab-item" data-tab="abaLandPage">LandPage</li>
+            <li class="tab-item" data-tab="abaLocalizacao">Localização</li>
+        </ul>
+    </nav>
+
+    <main class="content-wrapper">
+        
+        <!-- ABA 1 — ABERTURA (correta e isolada) -->
+<div id="abaAbertura" class="tab-content active">
+
+    <div class="capa-projeto">
+        <div class="capa-overlay">
+            <h1 class="capa-titulo">Abertura — Projeto Final Web 1</h1>
+            <p class="capa-sub">
+                Desenvolvimento WEB - 1 | HTML • CSS • JavaScript
+            </p>
+        </div>
+    </div>
+
+</div>
+
+            
+            <div id="abaCadastroPessoal" class="tab-content">
+
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Cadastro Pessoa Física</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+
+            <p>Para realizar seu cadastro, preencha os dados abaixo.</p>
+            <p class="login-prompt">
+                Caso já possua um cadastro,
+                <a href="#">Acesse sua conta aqui</a>.
+            </p>
+
+            <form class="cadastro-form">
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="cpf">CPF*</label>
+                        <input type="text" id="cpf" placeholder="000.000.000-00">
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="nome-completo">Nome Completo*</label>
+                        <input type="text" id="nome-completo" placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="nascimento">Nascimento*</label>
+                        <input type="text" id="nascimento" placeholder="dd/mm/aaaa">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="rg">RG*</label>
+                        <input type="text" id="rg" placeholder="Digite o seu RG">
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="email">E-mail*</label>
+                        <input type="email" id="email" placeholder="Digite seu e-mail">
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="confirmar-email">Confirme seu E-mail*</label>
+                        <input type="email" id="confirmar-email" placeholder="Digite seu e-mail novamente">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="senha">Crie uma senha*</label>
+                        <div class="password-group">
+                            <input type="password" id="senha" placeholder="Digite uma senha">
+                            <span class="password-toggle"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="celular">Celular*</label>
+                        <input type="text" id="celular" placeholder="(00) 0 0000-0000">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group quarter">
+                        <label for="cep">CEP*</label>
+                        <input type="text" id="cep" placeholder="00000-000">
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="endereco">Endereço*</label>
+                        <input type="text" id="endereco" placeholder="Digite o endereço">
+                    </div>
+
+                    <div class="form-group quarter">
+                        <label for="numero">Número*</label>
+                        <input type="text" id="numero">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group quarter">
+                        <label for="complemento">Complemento</label>
+                        <input type="text" id="complemento">
+                    </div>
+
+                    <div class="form-group quarter">
+                        <label for="bairro">Bairro*</label>
+                        <input type="text" id="bairro" placeholder="Digite o bairro">
+                    </div>
+
+                    <div class="form-group quarter">
+                        <label for="cidade">Cidade*</label>
+                        <input type="text" id="cidade" placeholder="Digite a cidade">
+                    </div>
+
+                    <div class="form-group quarter">
+                        <label for="estado">Estado*</label>
+                        <select id="estado">
+                            <option value="">Selecione o estado</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="aceito-termos">
+                    <label for="aceito-termos">
+                        Li e concordo com o
+                        <a href="#">Regulamento</a>,
+                        Política de Privacidade
+                        e <a href="#">Termos de uso</a>*
+                    </label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="receber-ofertas" checked>
+                    <label for="receber-ofertas">
+                        Aceito receber ofertas e novidades do Atacadão por e-mail.
+                    </label>
+                </div>
+
+                <div class="captcha">
+                    <p>Confirme que é humano</p>
+                    <div class="captcha-placeholder"></div>
+                </div>
+
+                <p class="required-fields">*Campos obrigatórios</p>
+
+                <div class="form-actions">
+                    <button type="submit" class="button-continue">CONTINUAR</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+</div>
+  
+            <!-- Aba Cadastro Estudantil Atualizada -->
+<div id="abaCadastroEstudantil" class="tab-content">
+
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Cadastro Estudantil</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <p>Preencha os dados abaixo para o seu cadastro estudantil.</p>
+            <p class="login-prompt">Caso já possua cadastro, <a href="#">acesse sua conta aqui</a>.</p>
+
+            <form class="cadastro-form">
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="nome-estudante">Nome Completo do Estudante*</label>
+                        <input type="text" id="nome-estudante" placeholder="Digite o nome completo do estudante">
+                    </div>
+                    <div class="form-group half">
+                        <label for="data-nascimento-estudante">Data de Nascimento*</label>
+                        <input type="text" id="data-nascimento-estudante" placeholder="dd/mm/aaaa">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="email-estudante">E-mail Estudantil*</label>
+                        <input type="email" id="email-estudante" placeholder="seuemail@escola.com.br">
+                    </div>
+                    <div class="form-group half">
+                        <label for="confirmar-email-estudante">Confirme seu E-mail Estudantil*</label>
+                        <input type="email" id="confirmar-email-estudante" placeholder="Digite seu e-mail novamente">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="instituicao-ensino">Instituição de Ensino*</label>
+                        <input type="text" id="instituicao-ensino" placeholder="Nome da sua escola/universidade">
+                    </div>
+                    <div class="form-group half">
+                        <label for="curso-serie">Curso/Série*</label>
+                        <input type="text" id="curso-serie" placeholder="Ex: Ensino Médio, Engenharia">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="matricula">Número de Matrícula (ou RA)*</label>
+                        <input type="text" id="matricula" placeholder="Digite seu número de matrícula">
+                    </div>
+                    <div class="form-group half">
+                        <label for="periodo-letivo">Período Letivo Atual*</label>
+                        <input type="text" id="periodo-letivo" placeholder="Ex: 2024.1, 3º Ano">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="senha-estudantil">Crie uma senha*</label>
+                        <div class="password-group">
+                            <input type="password" id="senha-estudantil" placeholder="Digite uma senha segura">
+                            <span class="password-toggle"></span>
+                        </div>
+                    </div>
+                    <div class="form-group half">
+                        <label for="celular-estudante">Celular (Opcional)</label>
+                        <input type="text" id="celular-estudante" placeholder="(00) 0 0000-0000">
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="aceito-termos-estudantil">
+                    <label for="aceito-termos-estudantil">Li e concordo com o <a href="#">Regulamento Estudantil</a> e as <a href="#">Políticas de Uso</a>*</label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="receber-novidades-estudantil" checked>
+                    <label for="receber-novidades-estudantil">Desejo receber novidades e ofertas para estudantes por e-mail.</label>
+                </div>
+
+                <div class="captcha">
+                    <p>Confirme que é humano</p>
+                    <div class="captcha-placeholder"></div>
+                </div>
+
+                <p class="required-fields">*Campos obrigatórios</p>
+
+                <div class="form-actions">
+                    <button type="submit" class="button-continue">CADASTRAR</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+</div>
+
+            <!-- Aba Cadastro Postal Atualizada -->
+<div id="abaCadastroPostal" class="tab-content">
+
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Cadastro Postal</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <p>Preencha os dados abaixo para cadastrar seu endereço principal.</p>
+            <p class="login-prompt">Endereço já cadastrado? <a href="#">Acesse sua conta aqui</a>.</p>
+
+            <form class="cadastro-form">
+                <div class="form-row">
+                    <div class="form-group full">
+                        <label for="cep">CEP (Código de Endereçamento Postal)*</label>
+                        <input type="text" id="cep" placeholder="00000-000">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group full">
+                        <label for="logradouro">Logradouro (Rua, Avenida, etc)*</label>
+                        <input type="text" id="logradouro" placeholder="Ex: Rua das Flores">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="numero">Número*</label>
+                        <input type="text" id="numero" placeholder="Ex: 123">
+                    </div>
+                    <div class="form-group half">
+                        <label for="complemento">Complemento (Apto, Bloco, etc)</label>
+                        <input type="text" id="complemento" placeholder="Ex: Apto 101, Bloco B">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="bairro">Bairro*</label>
+                        <input type="text" id="bairro" placeholder="Nome do bairro">
+                    </div>
+                    <div class="form-group half">
+                        <label for="cidade">Cidade*</label>
+                        <input type="text" id="cidade" placeholder="Nome da cidade">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="estado">Estado (UF)*</label>
+                        <input type="text" id="estado" placeholder="Ex: SP, RJ">
+                    </div>
+                    <div class="form-group half">
+                        <label for="pais">País*</label>
+                        <input type="text" id="pais" value="Brasil" readonly>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group full">
+                        <label for="ponto-referencia">Ponto de Referência (Opcional)</label>
+                        <input type="text" id="ponto-referencia" placeholder="Ex: Próximo à padaria X">
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="aceito-termos-postal">
+                    <label for="aceito-termos-postal">Li e concordo com o <a href="#">Regulamento</a> e as <a href="#">Políticas de Uso</a>*</label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="endereco-entrega-padrao" checked>
+                    <label for="endereco-entrega-padrao">Definir como meu endereço de entrega/cobrança padrão.</label>
+                </div>
+
+                <div class="captcha">
+                    <p>Confirme que é humano</p>
+                    <div class="captcha-placeholder"></div>
+                </div>
+
+                <p class="required-fields">*Campos obrigatórios</p>
+
+                <div class="form-actions">
+                    <button type="submit" class="button-continue">SALVAR ENDEREÇO</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</div>
+
+          <!-- Aba 5 — TABELA DINÂMICA (CORRIGIDA) -->
+<div id="abaTabelaDinamica" class="tab-content">
+
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Tabela Dinâmica de Estudantes</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+
+            <p>Use a busca para filtrar estudantes rapidamente.</p>
+
+            <div class="search-box">
+                <input type="text" id="search" placeholder="Digite para filtrar...">
+                <button class="btn-search" id="btnBuscar">BUSCAR</button>
+                <button class="btn-clear" id="btnLimpar">LIMPAR</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table id="dynamicTable">
+                    <thead>
+                        <tr>
+                            <th data-column="nome">Nome</th>
+                            <th data-column="idade">Idade</th>
+                            <th data-column="cidade">Cidade</th>
+                            <th data-column="curso">Curso</th>
+                            <th data-column="nota">Nota</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+        </section>
+    </main>
+
+</div>
+
+  <!-- ABA 6 — CARROSSEL -->
+<div id="abaCarrossel" class="tab-content">
+    
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Carrossel de Imagens</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <p>Navegue pelas imagens usando as setas ou os indicadores abaixo.</p>
+            
+            <div class="carousel-container">
+                
+                <div class="carousel-track">
+                    
+                    <div class="carousel-slide active">
+                        <img src="Imagens/trabalho neto3.jpeg" alt="Escalada em Rocha">
+                        <div class="slide-caption">Escalada em Rocha: Conquiste o topo!</div>
+                    </div>
+                    
+                    <div class="carousel-slide">
+                        <img src="Imagens/trabalho do neto2.webp" alt="Mergulho Profundo">
+                        <div class="slide-caption">Mergulho: Descubra o mundo subaquático.</div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="Imagens/trabalho neto.jpg" alt="Mountain Bike">
+                        <div class="slide-caption">Mountain Bike: Trilhas e adrenalina.</div>
+                    </div>
+                    
+                </div>
+                
+                <button class="carousel-button prev" id="prevSlide">&#10094;</button>
+                <button class="carousel-button next" id="nextSlide">&#10095;</button>
+                
+                <div class="carousel-indicators" id="carouselIndicators"></div>
+
+            </div>
+            
+            <div class="chart-info" style="margin-top: 30px;">
+                <h3>Sobre o Carrossel</h3>
+                <p>
+                    Este carrossel demonstra sobre o conteúdo que eu escolhi para usar no meu primeiro desenvolvimento de site do semestre, o papel do carrousel é utilizado para criar interatividade, controlando a visibilidade dos slides 
+                    e a navegação por eventos de clique nas setas e indicadores.
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+</div>
+ 
+<!-- ABA 7 — GRÁFICOS -->
+<div id="abaGraficos" class="tab-content">
+
+    <header class="header">
+        <div class="header-content">
+            <h1 class="header-title">Gráficos - Notas 1º Semestre</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <p style="text-align: center; margin-bottom: 40px;">
+                Visualização das notas do 1º semestre em diferentes formatos de gráficos.
+            </p>
+
+            <!-- GRÁFICO 1: BARRAS VERTICAIS -->
+            <div class="grafico-card">
+                <h3 class="grafico-titulo">1. Gráfico de Barras</h3>
+                <p class="grafico-descricao">Comparação de desempenho por matéria</p>
+                <div class="grafico-container">
+                    <canvas id="graficoBarras"></canvas>
+                </div>
+            </div>
+
+            <!-- GRÁFICO 2: FUNIL (BARRAS HORIZONTAIS) -->
+            <div class="grafico-card">
+                <h3 class="grafico-titulo">2. Gráfico de Funil</h3>
+                <p class="grafico-descricao">Ranking de notas do maior para o menor</p>
+                <div class="grafico-container">
+                    <canvas id="graficoFunil"></canvas>
+                </div>
+            </div>
+
+            <!-- GRÁFICO 3: PIZZA -->
+            <div class="grafico-card">
+                <h3 class="grafico-titulo">3. Gráfico de Pizza</h3>
+                <p class="grafico-descricao">Proporção das notas por matéria</p>
+                <div class="grafico-container grafico-menor">
+                    <canvas id="graficoPizza"></canvas>
+                </div>
+            </div>
+
+            <!-- GRÁFICO 4: LINHA -->
+            <div class="grafico-card">
+                <h3 class="grafico-titulo">4. Gráfico de Linha</h3>
+                <p class="grafico-descricao">Evolução das notas entre as matérias</p>
+                <div class="grafico-container">
+                    <canvas id="graficoLinha"></canvas>
+                </div>
+            </div>
+
+            <!-- GRÁFICO 5: ROSCA (DOUGHNUT) -->
+            <div class="grafico-card">
+                <h3 class="grafico-titulo">5. Gráfico de Rosca</h3>
+                <p class="grafico-descricao">Distribuição das notas em formato rosca</p>
+                <div class="grafico-container grafico-menor">
+                    <canvas id="graficoRosca"></canvas>
+                </div>
+            </div>
+
+            <!-- GRÁFICO 6: RADAR -->
+            <div class="grafico-card">
+                <h3 class="grafico-titulo">6. Gráfico de Radar</h3>
+                <p class="grafico-descricao">Visão geral do desempenho em todas as áreas</p>
+                <div class="grafico-container grafico-menor">
+                    <canvas id="graficoRadar"></canvas>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+</div>
+
+<!-- ABA 8 — LANDING PAGE - VIVAZ ADVENTURE -->
+<div id="abaLandPage" class="tab-content">
+    
+    <!-- HERO SECTION -->
+    <section class="lp-hero">
+        <div class="lp-hero-overlay"></div>
+        <div class="lp-hero-content">
+            <h1 class="lp-hero-title">VIVAZ ADVENTURE</h1>
+            <p class="lp-hero-subtitle">Só o impossível nos interessa. Ouse Viver!</p>
+            <p class="lp-hero-desc">Guias experientes, segurança máxima e pura adrenalina em cada jornada.</p>
+            <div class="lp-hero-buttons">
+                <button class="lp-btn-primary">Explorar Aventuras</button>
+                <button class="lp-btn-secondary">Saiba Mais</button>
+            </div>
+        </div>
+        <div class="lp-hero-scroll">
+            <span>Role para baixo</span>
+            <div class="lp-scroll-arrow">▼</div>
+        </div>
+    </section>
+
+    <!-- AVENTURAS / SERVIÇOS -->
+    <section class="lp-aventuras">
+        <div class="lp-section-header">
+            <h2>Nossas Expedições Inesquecíveis</h2>
+            <p>Escolha sua próxima aventura e viva experiências únicas</p>
+        </div>
+        
+        <div class="lp-cards-grid">
+            
+            <div class="lp-card">
+                <div class="lp-card-icon">🧗</div>
+                <h3>Escalada em Rocha</h3>
+                <p>Supere a gravidade e conquiste picos com o suporte de nossos instrutores certificados.</p>
+                <ul class="lp-card-features">
+                    <li>✓ Instrutores certificados</li>
+                    <li>✓ Equipamento profissional</li>
+                    <li>✓ Todos os níveis</li>
+                </ul>
+                <button class="lp-card-btn">Reservar Agora</button>
+            </div>
+
+            <div class="lp-card lp-card-featured">
+                <div class="lp-card-badge">MAIS POPULAR</div>
+                <div class="lp-card-icon">🤿</div>
+                <h3>Mergulho Profundo</h3>
+                <p>Explore o mundo subaquático. Certificação e mergulhos recreativos em águas cristalinas.</p>
+                <ul class="lp-card-features">
+                    <li>✓ Certificação PADI</li>
+                    <li>✓ Águas cristalinas</li>
+                    <li>✓ Vida marinha incrível</li>
+                </ul>
+                <button class="lp-card-btn">Reservar Agora</button>
+            </div>
+
+            <div class="lp-card">
+                <div class="lp-card-icon">🚵</div>
+                <h3>Mountain Bike</h3>
+                <p>Velocidade e trilhas desafiadoras. Equipamento de ponta e roteiros off-road para todos.</p>
+                <ul class="lp-card-features">
+                    <li>✓ Bikes profissionais</li>
+                    <li>✓ Trilhas exclusivas</li>
+                    <li>✓ Guias especializados</li>
+                </ul>
+                <button class="lp-card-btn">Reservar Agora</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ESTATÍSTICAS -->
+    <section class="lp-stats">
+        <div class="lp-stats-grid">
+            <div class="lp-stat-item">
+                <span class="lp-stat-number">500+</span>
+                <span class="lp-stat-label">Aventureiros</span>
+            </div>
+            <div class="lp-stat-item">
+                <span class="lp-stat-number">50+</span>
+                <span class="lp-stat-label">Expedições</span>
+            </div>
+            <div class="lp-stat-item">
+                <span class="lp-stat-number">15</span>
+                <span class="lp-stat-label">Destinos</span>
+            </div>
+            <div class="lp-stat-item">
+                <span class="lp-stat-number">100%</span>
+                <span class="lp-stat-label">Segurança</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section class="lp-sobre">
+        <div class="lp-sobre-content">
+            <div class="lp-sobre-text">
+                <h2>Sobre a Vivaz Adventure</h2>
+                <p>Somos a sua porta de entrada para experiências radicais e seguras. Nossa equipe é formada por guias experientes e apaixonados, prontos para te levar aos lugares mais incríveis e desafiadores.</p>
+                <p>Acreditamos que a aventura não é apenas um hobby, mas um estilo de vida que pode te trazer experiências inexplicáveis, fazendo um bem para sua mente, seu corpo e espírito.</p>
+                <div class="lp-sobre-features">
+                    <div class="lp-feature">
+                        <span class="lp-feature-icon">🛡️</span>
+                        <div>
+                            <strong>Segurança Total</strong>
+                            <p>Equipamentos certificados e protocolos rigorosos</p>
+                        </div>
+                    </div>
+                    <div class="lp-feature">
+                        <span class="lp-feature-icon">🏆</span>
+                        <div>
+                            <strong>Equipe Premiada</strong>
+                            <p>Guias com certificações internacionais</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lp-sobre-image">
+                <div class="lp-image-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="lp-depoimentos">
+        <div class="lp-section-header">
+            <h2>O Que Nossos Aventureiros Dizem</h2>
+            <p>Experiências reais de quem já viveu a aventura</p>
+        </div>
+        
+        <div class="lp-depoimentos-grid">
+            <div class="lp-depoimento">
+                <div class="lp-depoimento-stars">★★★★★</div>
+                <p>"A melhor experiência da minha vida! A equipe é super profissional e me senti seguro o tempo todo."</p>
+                <div class="lp-depoimento-autor">
+                    <strong>Carlos Silva</strong>
+                    <span>Escalada em Rocha</span>
+                </div>
+            </div>
+            
+            <div class="lp-depoimento">
+                <div class="lp-depoimento-stars">★★★★★</div>
+                <p>"O mergulho foi incrível! Ver os corais e peixes de perto foi mágico. Super recomendo!"</p>
+                <div class="lp-depoimento-autor">
+                    <strong>Ana Oliveira</strong>
+                    <span>Mergulho Profundo</span>
+                </div>
+            </div>
+            
+            <div class="lp-depoimento">
+                <div class="lp-depoimento-stars">★★★★★</div>
+                <p>"Trilhas desafiadoras e paisagens de tirar o fôlego. Voltarei com certeza!"</p>
+                <div class="lp-depoimento-autor">
+                    <strong>Pedro Santos</strong>
+                    <span>Mountain Bike</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="lp-cta">
+        <div class="lp-cta-content">
+            <h2>Pronto Para Sua Próxima Aventura?</h2>
+            <p>Entre em contato conosco e comece a planejar uma experiência inesquecível!</p>
+            <div class="lp-cta-buttons">
+                <button class="lp-btn-primary lp-btn-large">Fale Conosco</button>
+                <button class="lp-btn-secondary lp-btn-large">Ver Pacotes</button>
+            </div>
+            <div class="lp-cta-contact">
+                <span>📞 (11) 99999-8888</span>
+                <span>✉️ contato@vivazadventure.com</span>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- ABA 9 — LOCALIZAÇÃO - FATEC FRANCA -->
+<div id="abaLocalizacao" class="tab-content">
+    
+    <!-- HEADER DA LOCALIZAÇÃO -->
+    <section class="loc-header">
+        <div class="loc-header-content">
+            <h1>Nossa Localização</h1>
+            <p>Venha nos visitar! Estamos prontos para receber você.</p>
+        </div>
+    </section>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="loc-content">
+        
+        <!-- MAPA -->
+        <div class="loc-map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3701.2892045498584!2d-47.41725492467104!3d-20.54763978098058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b0a5e5c2b8d0a1%3A0x8c8b8b8b8b8b8b8b!2sR.%20Ir%C3%AAnio%20Grecco%2C%204580%20-%20Vila%20Imperador%2C%20Franca%20-%20SP%2C%2014405-191!5e0!3m2!1spt-BR!2sbr!4v1699999999999!5m2!1spt-BR!2sbr"
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <!-- INFORMAÇÕES -->
+        <div class="loc-info">
+            
+            <!-- CARD PRINCIPAL -->
+            <div class="loc-card-main">
+                <div class="loc-logo">🎓</div>
+                <h2>Fatec Franca</h2>
+                <p class="loc-subtitle">Faculdade de Tecnologia de Franca<br>"Dr. Thomaz Novelino"</p>
+            </div>
+
+            <!-- DADOS DE CONTATO -->
+            <div class="loc-details">
+                
+                <div class="loc-item">
+                    <div class="loc-icon">📍</div>
+                    <div class="loc-text">
+                        <strong>Endereço</strong>
+                        <p>Rua Irênio Grecco, nº 4580<br>Vila Imperador<br>Franca/SP - CEP: 14405-191</p>
+                    </div>
+                </div>
+
+                <div class="loc-item">
+                    <div class="loc-icon">🏛️</div>
+                    <div class="loc-text">
+                        <strong>CNPJ</strong>
+                        <p>62.823.257/0109-10</p>
+                    </div>
+                </div>
+
+                <div class="loc-item">
+                    <div class="loc-icon">📞</div>
+                    <div class="loc-text">
+                        <strong>Telefone</strong>
+                        <p>(16) 3711-1234</p>
+                    </div>
+                </div>
+
+                <div class="loc-item">
+                    <div class="loc-icon">✉️</div>
+                    <div class="loc-text">
+                        <strong>E-mail</strong>
+                        <p>fatecfranca@fatec.sp.gov.br</p>
+                    </div>
+                </div>
+
+                <div class="loc-item">
+                    <div class="loc-icon">🌐</div>
+                    <div class="loc-text">
+                        <strong>Website</strong>
+                        <p>www.fatecfranca.edu.br</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- HORÁRIOS -->
+            <div class="loc-schedule">
+                <h3>🕐 Horário de Funcionamento</h3>
+                <div class="loc-schedule-grid">
+                    <div class="loc-schedule-item">
+                        <span class="loc-day">Segunda a Sexta</span>
+                        <span class="loc-time">07:30 - 22:30</span>
+                    </div>
+                    <div class="loc-schedule-item">
+                        <span class="loc-day">Sábado</span>
+                        <span class="loc-time">08:00 - 12:00</span>
+                    </div>
+                    <div class="loc-schedule-item loc-closed">
+                        <span class="loc-day">Domingo</span>
+                        <span class="loc-time">Fechado</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTÃO -->
+            <a href="https://www.google.com/maps/dir//R.+Ir%C3%AAnio+Grecco,+4580+-+Vila+Imperador,+Franca+-+SP,+14405-191" 
+               target="_blank" 
+               class="loc-btn">
+                📍 Como Chegar
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- SEÇÃO ADICIONAL -->
+    <section class="loc-about">
+        <div class="loc-about-content">
+            <h3>Sobre a Fatec Franca</h3>
+            <p>A Faculdade de Tecnologia de Franca "Dr. Thomaz Novelino" é uma instituição pública de ensino superior mantida pelo Governo do Estado de São Paulo, vinculada ao Centro Estadual de Educação Tecnológica Paula Souza (CEETEPS). Oferece cursos superiores de tecnologia com excelência e qualidade, formando profissionais preparados para o mercado de trabalho.</p>
+            
+            <div class="loc-courses">
+                <h4>Cursos Oferecidos:</h4>
+                <div class="loc-courses-grid">
+                    <div class="loc-course">💻 Análise e Desenvolvimento de Sistemas</div>
+                    <div class="loc-course">💻 Desenvolvimento de Software e Multíplataformas</div>
+                    <div class="loc-course">🏭 Gestão da Produção Industrial</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 | Portfólio de Desenvolvimento Web</p>
+        <p>Desenvolvido por: Pedro Henrique Alves</p>
+        <p>1º semestre Desenvolvimento WEB 1</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="carrosel.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="graficos.js"></script>
+
+
+</body>
+</html>
